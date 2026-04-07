@@ -1,0 +1,1 @@
+[{"domain": ".web.whatsapp.com", "expiry": 1767779038, "httpOnly": false, "name": "wa_web_lang_pref", "path": "/", "sameSite": "Lax", "secure": true, "value": "en_US"}, {"domain": ".web.whatsapp.com", "expiry": 1773135809, "httpOnly": true, "name": "wa_ul", "path": "/", "sameSite": "Lax", "secure": true, "value": "7747c14e-78fa-443c-9a83-2117ca99b3b0"}]

@@ -1,0 +1,788 @@
+{
+  "refined": [
+    {
+      "text": "Google is hiring for an Associate Software Developer Intern.",
+      "category": "career",
+      "summary": "Google is hiring for an Associate Software Developer Intern.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The Google internship offers a stipend of INR 1,00,000.",
+      "category": "career",
+      "summary": "The Google internship offers a stipend of INR 1,00,000.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "No prior experience is required for the Google internship role.",
+      "category": "career",
+      "summary": "No prior experience is required for the Google internship role.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Sarvagya's profile matches the Google internship opportunity.",
+      "category": "career",
+      "summary": "Sarvagya's profile matches the Google internship opportunity.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Swiggy is actively hiring for a Junior Software Engineer in India.",
+      "category": "career",
+      "summary": "Swiggy is actively hiring for a Junior Software Engineer in India.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Oceaneering is actively hiring for an Apprentice - Data Scientist in Chandigarh.",
+      "category": "career",
+      "summary": "Oceaneering is actively hiring for an Apprentice - Data Scientist in Chandigarh.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Intuit is actively hiring for a Machine Learning Engineer - 1 in Bengaluru.",
+      "category": "career",
+      "summary": "Intuit is actively hiring for a Machine Learning Engineer - 1 in Bengaluru.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "UBS is actively hiring for a Data Scientist (GenAi, RAG, LLM, NLP) in the Mumbai Metropolitan Region.",
+      "category": "career",
+      "summary": "UBS is actively hiring for a Data Scientist (GenAi, RAG, LLM, NLP) in the Mumbai Metropolitan Region.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "techolution is actively hiring for an AI Python Intern in Hyderabad.",
+      "category": "career",
+      "summary": "techolution is actively hiring for an AI Python Intern in Hyderabad.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Skillzenloop is offering a Data Scientist Intern role (India), noted as a high experience match.",
+      "category": "career",
+      "summary": "Skillzenloop is offering a Data Scientist Intern role (India), noted as a high experience match.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Sarvagya Singh has new notifications on his ORCID record.",
+      "category": "misc",
+      "summary": "Sarvagya Singh has new notifications on his ORCID record.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "A new work titled 'Are you hallucinated? Insights into large language models' (2025-12-20) was added to Sarvagya's ORCID record.",
+      "category": "misc",
+      "summary": "A new work titled 'Are you hallucinated? Insights into large language models' (2025-12-20) was added to Sarvagya's ORCID",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The DOI for the new ORCID work is 10.1016/j.icte.2025.12.011.",
+      "category": "misc",
+      "summary": "The DOI for the new ORCID work is 10.1016/j.icte.2025.12.011.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Adjust ORCID email frequency and manage subscription preferences in account settings.",
+      "category": "misc",
+      "summary": "Adjust ORCID email frequency and manage subscription preferences in account settings.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Learn more about ORCID notification inbox workings.",
+      "category": "misc",
+      "summary": "Learn more about ORCID notification inbox workings.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Review ORCID privacy policy.",
+      "category": "academic",
+      "summary": "Review ORCID privacy policy.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "ORCID Inc. address is 10411 Motor City Drive, Suite 750, Bethesda, MD 20817, USA.",
+      "category": "misc",
+      "summary": "ORCID Inc. address is 10411 Motor City Drive, Suite 750, Bethesda, MD 20817, USA.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The attached file contains fund and securities balance as of 13-12-25, provided by GROWW INVEST TECH PRIVATE LIMITED.",
+      "category": "finance",
+      "summary": "The attached file contains fund and securities balance as of 13-12-25, provided by GROWW INVEST TECH PRIVATE LIMITED.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "To open the attachment, use your PAN number in upper case as the password.",
+      "category": "security",
+      "summary": "To open the attachment, use your PAN number in upper case as the password.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "A negative number in the attachment signifies a debit balance or balance payable by you.",
+      "category": "misc",
+      "summary": "A negative number in the attachment signifies a debit balance or balance payable by you.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The balances provided are what is maintained with the broker and exclude personal bank account and demat account balances.",
+      "category": "misc",
+      "summary": "The balances provided are what is maintained with the broker and exclude personal bank account and demat account balance",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Compare the weekly funds, securities, and commodities balances received from the Exchange with the weekly statement from the stockbroker.",
+      "category": "misc",
+      "summary": "Compare the weekly funds, securities, and commodities balances received from the Exchange with the weekly statement from",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Report any discrepancy in balances immediately in writing to your Broker.",
+      "category": "misc",
+      "summary": "Report any discrepancy in balances immediately in writing to your Broker.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Contact GROWW INVEST TECH PRIVATE LIMITED customer service at support@groww.in or 9108800604.",
+      "category": "finance",
+      "summary": "Contact GROWW INVEST TECH PRIVATE LIMITED customer service at support@groww.in or 9108800604.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "In case of non-resolution by the broker, intimate the Exchange at ignse@nse.co.in or 18002660050.",
+      "category": "misc",
+      "summary": "In case of non-resolution by the broker, intimate the Exchange at ignse@nse.co.in or 18002660050.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Register an online complaint at https://smartodr.in/login.",
+      "category": "misc",
+      "summary": "Register an online complaint at https://smartodr.in/login.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Transactions executed within 90 calendar days prior to a trading member's disablement (or after the latest settlement date, whichever is later) may be eligible for IPFT compensation.",
+      "category": "task",
+      "summary": "Transactions executed within 90 calendar days prior to a trading member's disablement (or after the latest settlement da",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Refer to the IPFT compensation policy: https://static.nseindia.com//s3fs-public/inline-files/Policy_for_evaluation_of_claims_0.pdf.",
+      "category": "misc",
+      "summary": "Refer to the IPFT compensation policy: https://static.nseindia.com//s3fs-public/inline-files/Policy_for_evaluation_of_cl",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "SEBI introduced Demat Debit and Pledge Instruction (DDPI) (Circular dated April 04, 2022).",
+      "category": "misc",
+      "summary": "SEBI introduced Demat Debit and Pledge Instruction (DDPI) (Circular dated April 04, 2022).",
+      "is_task": false,
+      "deadline": "2022-04-04",
+      "urgency": 5
+    },
+    {
+      "text": "Brokers/depository participants cannot compel clients to execute DDPI or deny services for refusal.",
+      "category": "misc",
+      "summary": "Brokers/depository participants cannot compel clients to execute DDPI or deny services for refusal.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Refer to the SEBI Circular dated October 06, 2022, for permitted DDPI instructions: https://www.sebi.gov.in/legal/circulars/oct-2022/execution-of-demat-debit-and-pledge-instruction-ddpi-for-transfer-of-securities-towards-deliveries-settlement-obligations-and-pledging-re-pledging-of-securities-clarification_63724.html.",
+      "category": "misc",
+      "summary": "Refer to the SEBI Circular dated October 06, 2022, for permitted DDPI instructions: https://www.sebi.gov.in/legal/circul",
+      "is_task": false,
+      "deadline": "2022-10-06",
+      "urgency": 5
+    },
+    {
+      "text": "If giving physical instructions, sign against each specific purpose of DDPI.",
+      "category": "misc",
+      "summary": "If giving physical instructions, sign against each specific purpose of DDPI.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Deal only with SEBI registered intermediaries.",
+      "category": "misc",
+      "summary": "Deal only with SEBI registered intermediaries.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Ensure complete knowledge of products and risks before investing.",
+      "category": "finance",
+      "summary": "Ensure complete knowledge of products and risks before investing.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Offering fixed/guaranteed/regular returns/capital protection schemes is not allowed.",
+      "category": "misc",
+      "summary": "Offering fixed/guaranteed/regular returns/capital protection schemes is not allowed.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Brokers cannot enter loan agreements to pay interest on client funds/securities.",
+      "category": "misc",
+      "summary": "Brokers cannot enter loan agreements to pay interest on client funds/securities.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Do not trust emails, SMSs, or online videos promising high returns/profits.",
+      "category": "misc",
+      "summary": "Do not trust emails, SMSs, or online videos promising high returns/profits.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Fill all required details in the 'KYC' document yourself and receive a duly signed copy from your broker.",
+      "category": "misc",
+      "summary": "Fill all required details in the 'KYC' document yourself and receive a duly signed copy from your broker.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Understand the high risk before trading in derivatives.",
+      "category": "misc",
+      "summary": "Understand the high risk before trading in derivatives.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Opt for electronic contract notes/financial statements only if computer savvy and having your own email account.",
+      "category": "misc",
+      "summary": "Opt for electronic contract notes/financial statements only if computer savvy and having your own email account.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Do not share your login ID, password, OTP, or TPIN with any person (including broker employees).",
+      "category": "security",
+      "summary": "Do not share your login ID, password, OTP, or TPIN with any person (including broker employees).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Ensure all your trades are executed as per your instructions.",
+      "category": "misc",
+      "summary": "Ensure all your trades are executed as per your instructions.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Ensure receipt of payout of funds and securities within 1 working day of settlement.",
+      "category": "task",
+      "summary": "Ensure receipt of payout of funds and securities within 1 working day of settlement.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "If a running account is chosen, ensure settlement on the first Friday/Saturday of every month/quarter (as opted).",
+      "category": "misc",
+      "summary": "If a running account is chosen, ensure settlement on the first Friday/Saturday of every month/quarter (as opted).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Dealing in cash is prohibited.",
+      "category": "misc",
+      "summary": "Dealing in cash is prohibited.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Do not place securities with the broker/associate/authorized person.",
+      "category": "misc",
+      "summary": "Do not place securities with the broker/associate/authorized person.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Do not transfer securities as margin/collateral to the broker; they must be pledged from the client demat account.",
+      "category": "misc",
+      "summary": "Do not transfer securities as margin/collateral to the broker; they must be pledged from the client demat account.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Opt for DDPI only for: securities transfer for deliveries/settlement, initiating pledging for margins, and mutual fund/open offer transactions.",
+      "category": "misc",
+      "summary": "Opt for DDPI only for: securities transfer for deliveries/settlement, initiating pledging for margins, and mutual fund/o",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "DDPI/PoA are optional and should not be insisted upon for opening an account.",
+      "category": "misc",
+      "summary": "DDPI/PoA are optional and should not be insisted upon for opening an account.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Always keep your mobile number and email id updated with your broker.",
+      "category": "misc",
+      "summary": "Always keep your mobile number and email id updated with your broker.",
+      "is_task": true,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Do not ignore SMSs/e-mails regarding contract notes/trades/funds and securities balances.",
+      "category": "misc",
+      "summary": "Do not ignore SMSs/e-mails regarding contract notes/trades/funds and securities balances.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Verify the details of contract notes/trades/balances and report any discrepancy in writing immediately to your broker.",
+      "category": "misc",
+      "summary": "Verify the details of contract notes/trades/balances and report any discrepancy in writing immediately to your broker.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Verify the bank account details of the broker from the broker/Exchange website before transferring funds.",
+      "category": "misc",
+      "summary": "Verify the bank account details of the broker from the broker/Exchange website before transferring funds.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Starting October 1, 2025, make payments using standardized, validated, and exclusive UPI IDs.",
+      "category": "misc",
+      "summary": "Starting October 1, 2025, make payments using standardized, validated, and exclusive UPI IDs.",
+      "is_task": false,
+      "deadline": "2025-10-01",
+      "urgency": 5
+    },
+    {
+      "text": "For details on standardized UPI IDs, refer to: https://www.sebi.gov.in/legal/circulars/jun-2025/adoption-of-standardised-validated-and-exclusive-upi-ids-for-payment-collection-by-sebi-registered-intermediaries-from-investors_94535.html.",
+      "category": "finance",
+      "summary": "For details on standardized UPI IDs, refer to: https://www.sebi.gov.in/legal/circulars/jun-2025/adoption-of-standardised",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Claims for funds or securities given under indicative return agreements, or claims without transactions on the Exchange, will not be accepted by the Exchange if the broker defaults.",
+      "category": "misc",
+      "summary": "Claims for funds or securities given under indicative return agreements, or claims without transactions on the Exchange,",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Visit www.nseindia.com/invest/investors-home for investor awareness details.",
+      "category": "finance",
+      "summary": "Visit www.nseindia.com/invest/investors-home for investor awareness details.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Visit SEBI Investor Website: https://investor.sebi.gov.in/.",
+      "category": "finance",
+      "summary": "Visit SEBI Investor Website: https://investor.sebi.gov.in/.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Utilize the SEBI Saa₹thi Mobile App for investment information.",
+      "category": "finance",
+      "summary": "Utilize the SEBI Saa₹thi Mobile App for investment information.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Visit www.nseindia.com/invest/first-time-investor-know-your-rights for investor rights information.",
+      "category": "finance",
+      "summary": "Visit www.nseindia.com/invest/first-time-investor-know-your-rights for investor rights information.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Visit www.nseindia.com/invest/first-time-investor-fraud-dos-and-donts for fraud prevention tips.",
+      "category": "finance",
+      "summary": "Visit www.nseindia.com/invest/first-time-investor-fraud-dos-and-donts for fraud prevention tips.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "File an online complaint at www.nseindia.com/invest/file-a-complaint-online.",
+      "category": "finance",
+      "summary": "File an online complaint at www.nseindia.com/invest/file-a-complaint-online.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The general NSE website is www.nseindia.com.",
+      "category": "misc",
+      "summary": "The general NSE website is www.nseindia.com.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Email queries to ignse@nse.co.in, quoting your city name in the subject.",
+      "category": "misc",
+      "summary": "Email queries to ignse@nse.co.in, quoting your city name in the subject.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Trading in Rights Entitlement (RE) was introduced on May 20, 2020.",
+      "category": "misc",
+      "summary": "Trading in Rights Entitlement (RE) was introduced on May 20, 2020.",
+      "is_task": false,
+      "deadline": "2020-05-20",
+      "urgency": 5
+    },
+    {
+      "text": "Rights Entitlement must be subscribed to before the Issue Closing Date, or it will lapse and lose value.",
+      "category": "misc",
+      "summary": "Rights Entitlement must be subscribed to before the Issue Closing Date, or it will lapse and lose value.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Call the toll-free number 1800 266 0050 (select option 5) for clarification on UCI & Trade Alerts.",
+      "category": "misc",
+      "summary": "Call the toll-free number 1800 266 0050 (select option 5) for clarification on UCI & Trade Alerts.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Email UCI and Trade Alert queries to uci@nse.co.in, quoting your PAN and Mobile number.",
+      "category": "misc",
+      "summary": "Email UCI and Trade Alert queries to uci@nse.co.in, quoting your PAN and Mobile number.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Visit the SEBI Investor website at https://investor.sebi.gov.in to learn about Personal Finance and Investor Awareness Programs.",
+      "category": "finance",
+      "summary": "Visit the SEBI Investor website at https://investor.sebi.gov.in to learn about Personal Finance and Investor Awareness P",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Sarvagya Singh has new notifications on their ORCID record.",
+      "category": "misc",
+      "summary": "Sarvagya Singh has new notifications on their ORCID record.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Grant permissions via ORCID to allow Crossref to auto-update published works.",
+      "category": "misc",
+      "summary": "Grant permissions via ORCID to allow Crossref to auto-update published works.",
+      "is_task": true,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The publication 'Are you hallucinated? Insights into large language models' (DOI: 10.1016/j.icte.2025.12.011) is pending addition to the ORCID record.",
+      "category": "misc",
+      "summary": "The publication 'Are you hallucinated? Insights into large language models' (DOI: 10.1016/j.icte.2025.12.011) is pending",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Act on ORCID permissions using the link: https://orcid.org/inbox/encrypted/Z1ZBNjV0TVJmSWp1VzhsVk8yQlJ5b0l4alFzYUhUdlcvbkIrN2JvM1ppVT0/action.",
+      "category": "misc",
+      "summary": "Act on ORCID permissions using the link: https://orcid.org/inbox/encrypted/Z1ZBNjV0TVJmSWp1VzhsVk8yQlJ5b0l4alFzYUhUdlcvb",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "LeadSquared is hiring for a DevOps Internship (Bangalore Urban).",
+      "category": "career",
+      "summary": "LeadSquared is hiring for a DevOps Internship (Bangalore Urban).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Flowbit Private Limited is offering an AI Agent Development Internship with a stipend of INR 25,000 (Work From Home).",
+      "category": "career",
+      "summary": "Flowbit Private Limited is offering an AI Agent Development Internship with a stipend of INR 25,000 (Work From Home).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Peblo is offering an AI Video Generation Internship with a stipend of INR 18,000 (Work From Home).",
+      "category": "career",
+      "summary": "Peblo is offering an AI Video Generation Internship with a stipend of INR 18,000 (Work From Home).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The AI Signal is offering an AI Content Writing Internship with a stipend of INR 2,000 (Work From Home).",
+      "category": "career",
+      "summary": "The AI Signal is offering an AI Content Writing Internship with a stipend of INR 2,000 (Work From Home).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "MyCaptain is offering a Campaign Manager Internship with a stipend of INR 10,000 (Work From Home).",
+      "category": "career",
+      "summary": "MyCaptain is offering a Campaign Manager Internship with a stipend of INR 10,000 (Work From Home).",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Innoknowvex is offering a Digital Marketing & WhatsApp Outreach Executive role with a stipend of INR 15,000 (Work From Home).",
+      "category": "misc",
+      "summary": "Innoknowvex is offering a Digital Marketing & WhatsApp Outreach Executive role with a stipend of INR 15,000 (Work From H",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Nokasa technologies Pvt Limited is offering a Flutter Developer Internship with a stipend of INR 15,000 (Work From Home).",
+      "category": "career",
+      "summary": "Nokasa technologies Pvt Limited is offering a Flutter Developer Internship with a stipend of INR 15,000 (Work From Home)",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Explore internships, hiring challenges, quizzes, and hackathons on Unstop.",
+      "category": "career",
+      "summary": "Explore internships, hiring challenges, quizzes, and hackathons on Unstop.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Complete your profile on Unstop to get noticed by 30,000+ employers.",
+      "category": "task",
+      "summary": "Complete your profile on Unstop to get noticed by 30,000+ employers.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Access free ATS resumes and competition decks mentored by Google, Meesho, Amazon, and Accenture staff.",
+      "category": "misc",
+      "summary": "Access free ATS resumes and competition decks mentored by Google, Meesho, Amazon, and Accenture staff.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "2027 Graduating Batch students must MANDATORILY fill out the Practice Platform Data form at the earliest.",
+      "category": "misc",
+      "summary": "2027 Graduating Batch students must MANDATORILY fill out the Practice Platform Data form at the earliest.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The Practice Platform Data form link is https://forms.gle/7dVmBnzKcKxxSTmi6.",
+      "category": "misc",
+      "summary": "The Practice Platform Data form link is https://forms.gle/7dVmBnzKcKxxSTmi6.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Use 'NA' in the Practice Platform Data form if data is not available for any field.",
+      "category": "misc",
+      "summary": "Use 'NA' in the Practice Platform Data form if data is not available for any field.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "School Of Computer Science invites participation in the Bot Forge 2025 Technical Workshop.",
+      "category": "misc",
+      "summary": "School Of Computer Science invites participation in the Bot Forge 2025 Technical Workshop.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Bot Forge 2025 dates are December 23–24, 2025.",
+      "category": "misc",
+      "summary": "Bot Forge 2025 dates are December 23–24, 2025.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Bot Forge 2025 reporting time is 09:00 AM.",
+      "category": "misc",
+      "summary": "Bot Forge 2025 reporting time is 09:00 AM.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The venue for Bot Forge 2025 is Block 34, School of Computer Science and Engineering.",
+      "category": "misc",
+      "summary": "The venue for Bot Forge 2025 is Block 34, School of Computer Science and Engineering.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "The Bot Forge 2025 workshop focuses on building and scaling Discord bots, FastAPI backend, and database integration.",
+      "category": "misc",
+      "summary": "The Bot Forge 2025 workshop focuses on building and scaling Discord bots, FastAPI backend, and database integration.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Participants of Bot Forge 2025 will receive an e-Certificate of Participation.",
+      "category": "misc",
+      "summary": "Participants of Bot Forge 2025 will receive an e-Certificate of Participation.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Register for Bot Forge 2025 by visiting https://www.awslpu.in and registering under Upcoming Events.",
+      "category": "misc",
+      "summary": "Register for Bot Forge 2025 by visiting https://www.awslpu.in and registering under Upcoming Events.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Students unable to appear for the 9:30 AM Industry Benchmarking Test on December 20, 2025, may use alternate slots.",
+      "category": "misc",
+      "summary": "Students unable to appear for the 9:30 AM Industry Benchmarking Test on December 20, 2025, may use alternate slots.",
+      "is_task": false,
+      "deadline": "2025-12-20",
+      "urgency": 5
+    },
+    {
+      "text": "Alternate Slot 2 for the Industry Benchmarking Test is 12:00 PM on December 20, 2025.",
+      "category": "misc",
+      "summary": "Alternate Slot 2 for the Industry Benchmarking Test is 12:00 PM on December 20, 2025.",
+      "is_task": false,
+      "deadline": "2025-12-20",
+      "urgency": 5
+    },
+    {
+      "text": "Alternate Slot 3 for the Industry Benchmarking Test is 3:00 PM on December 20, 2025.",
+      "category": "misc",
+      "summary": "Alternate Slot 3 for the Industry Benchmarking Test is 3:00 PM on December 20, 2025.",
+      "is_task": false,
+      "deadline": "2025-12-20",
+      "urgency": 5
+    },
+    {
+      "text": "Alternate slots for the test are subject to availability and necessary verification in the same examination room.",
+      "category": "misc",
+      "summary": "Alternate slots for the test are subject to availability and necessary verification in the same examination room.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    },
+    {
+      "text": "Report well in advance for the alternate Industry Benchmarking Test slots; no further opportunities will be provided.",
+      "category": "misc",
+      "summary": "Report well in advance for the alternate Industry Benchmarking Test slots; no further opportunities will be provided.",
+      "is_task": false,
+      "deadline": null,
+      "urgency": 1
+    }
+  ]
+}

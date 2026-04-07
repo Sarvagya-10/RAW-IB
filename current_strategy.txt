@@ -1,0 +1,64 @@
+# Today's Tactical Action List (2025-12-17)
+
+1.  **[TODAY | URGENT - Time Sensitive]** Collect the University Honor Roll Certificate from Block 13, Room 209 (10:00 AM - 5:30 PM). (The deadline for collection at this location is December 22, 2025).
+2.  **[TODAY | OVERDUE]** Locate, download, and review the new Case-based Assignment posted by Dr. Gursimran Kaur (Task 2.2).
+3.  **[TODAY | URGENT]** Review Cursor 2.2 Features: Investigate the new Browser Layout Editor and Debug Mode features (Task 4.1).
+4.  **[TODAY]** Begin filtering and applying to the highest-stipend internships identified in the refined intelligence (Corgnetrix, Inceptionmind, J&J) and complete the review of yesterday's LinkedIn jobs notification (Task 1.1, 1.2).
+
+---
+
+# Strategic Execution Plan
+
+## 1. Career & Job Hunt Pipeline
+
+**Objective:** Secure a high-stipend or prestige Machine Learning / Software Engineering internship or full-time position utilizing existing profile strengths (Ex-DRDO Intern, AI CoE Member).
+
+| ID | Task | Status | Priority / Deadline | Relevant Data Points |
+| :--- | :--- | :--- | :--- | :--- |
+| 1.1 | **Review and Filter Job Leads:** Analyze the bulk of jobs received via LinkedIn notification (Mercor, DevAssure, Agile, Nike, etc.) and new listings (Branch, Softius, Tech Ahir, etc.). Apply to those matching ML/AI/Software Engineer criteria. | TODAY/OVERDUE | ASAP | Mercor (3 roles), DevAssure (AI Intern), Agile Tech, Nike (ITC Intern), Softius (ReactJS), Tech Ahir (Software Dev). |
+| 1.2 | **Prioritize High-Value Applications:** Focus on preparing applications for roles with significant stipends or reputation. Target: Data Scientist Internship (Alpha Data Tech, INR 60,000), AI & ML Internship (EY, ₹25,000), **Corgnetrix (Full Stack, ₹25,000), Inceptionmind (DevOps, ₹20,000), J&J (Digital Tech Associate, ₹20,000).** | PENDING | 2025-12-18 | High stipend roles listed. |
+| 1.3 | **Optimize Unstop Profile:** Complete profile details on Unstop to maximize visibility among 30,000+ employers. | PENDING | 2025-12-20 | Unstop profile optimization required. |
+| 1.4 | **Utilize ATS Resources:** Download and adapt free ATS resumes and competition decks provided by mentors from Google, Amazon, etc., for upcoming applications. | PENDING | Ongoing | Free ATS resources available via Unstop. |
+| 1.5 | **Explore Unstop Events:** Review upcoming Unstop events (Tech Fair 2025, Campus Ambassador Carnival, NGO Talent Fest) for potential networking or competitive opportunities. | PENDING | Ongoing | Unstop upcoming events listed. |
+| 1.6 | **Address LinkedIn Notification Issues:** If notifications are irrelevant, review LinkedIn customer help for managing job preferences. | PENDING | Low | LinkedIn customer help link provided. |
+| 1.7 | **Review Unstop Competitions:** Analyze eligibility (especially Hero Campus, TrailBlazers, Alchemy) and prepare for high-value competitions (L’Oréal Brandstorm 2026, Novartis NEST 2.0, Nation Building opportunity). | PENDING | Ongoing | Focus on PPI opportunities and large prizes. |
+
+## 2. Academic & Professional Development
+
+**Objective:** Successfully manage current academic workload, complete mandatory assignments, and strategically enroll in high-impact skill courses.
+
+| ID | Task | Status | Priority / Deadline | Relevant Data Points |
+| :--- | :--- | :--- | :--- | :--- |
+| 2.1 | **ATTEND: Infosys Orientation:** Participate in the Infosys Limited Virtual Internship Orientation Session. | COMPLETE | 2025-12-16 (5:00 PM) | Session concluded. Proceed with next steps. |
+| 2.2 | **ACTION: Case-based Assignment:** Locate, download, and review the new Case-based Assignment posted by Dr. Gursimran Kaur. | TODAY/URGENT | ASAP | Assignment posted yesterday (2025-12-16). |
+| 2.3 | **Review CPE Course Enrollment:** Evaluate SKILL DEVELOPMENT AND COMPETITIVE EXAM courses offered by CPE based on career goals. | PENDING | 2025-12-25 | Last date to join is 31st December 2025. Link: `https://skilldevelopment.lpu.in`. |
+| 2.4 | **Review LinkedIn Year in Review:** Analyze the personalized 2025 Year in Review for branding consistency and self-reflection on achievements (Ex-DRDO, Board of Studies Rep). | PENDING | Low | LinkedIn data available. |
+
+## 3. Financial & Trading Management
+
+**Objective:** Maintain regulatory compliance and set up the new trading application environment.
+
+| ID | Task | Status | Priority / Deadline | Relevant Data Points |
+| :--- | :--- | :--- | :--- | :--- |
+| 3.1 | **Review Collateral Report:** Open the attached Angel One Limited collateral report using PAN (uppercase) and verify the data against the SMS summary (7276317514). | PENDING | ASAP | Client ID: AAAK965053. Report dated 29/11/2025. |
+| 3.2 | **Report Discrepancies:** If any discrepancy is found in the collateral data, report it immediately to Angel One Limited. | PENDING | ASAP | Discrepancy reporting required. |
+| 3.3 | **Configure APE Trading App:** Use the provided API Key (`nI0vrjYH`) and Secret Key to set up and modify the 'APE' trading app via the SmartAPI dashboard. | PENDING | 2025-12-18 | APE app is live. SmartAPI dashboard access needed. |
+| 3.4 | **Join SmartAPI Forum:** Sign up for the SmartAPI Forum for assistance or ideas regarding the APE app. | PENDING | 2025-12-20 | Forum sign-up recommended. |
+
+## 4. Technical Skill Development & Tooling
+
+**Objective:** Stay current with advanced development tools and maximize productivity.
+
+| ID | Task | Status | Priority / Deadline | Relevant Data Points |
+| :--- | :--- | :--- | :--- | :--- |
+| 4.1 | **Review Cursor 2.2 Features:** Investigate the new Browser Layout Editor and Debug Mode features to integrate them into the workflow. | TODAY/URGENT | 2025-12-17 | Changelog available: `https://cursor.com/changelog/2-2`. |
+| 4.2 | **Study Cursor Documentation:** Review specific documentation for the Browser Visual Editor and Debug Mode. | PENDING | 2025-12-19 | Links provided for visual editor and debug mode. |
+
+## 5. Administrative & Certifications
+
+**Objective:** Collect outstanding documentation and ensure academic recognition is secured.
+
+| ID | Task | Status | Priority / Deadline | Relevant Data Points |
+| :--- | :--- | :--- | :--- | :--- |
+| 5.1 | **Collect Honor Roll Certificate (Block 13):** Physically collect the University Honor Roll Certificate from Block 13, Room 209 (10:00 AM - 5:30 PM). | TODAY/URGENT | 2025-12-22 | Certificate is ready. |
+| 5.2 | **Contingency Planning (Block 32):** If collection is missed before the deadline, plan to retrieve the certificate from Block 32, Basement – Record Cell Window. | PENDING | After 2025-12-22 | Alternative collection location. |
